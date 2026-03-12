@@ -1,0 +1,61 @@
+[0.026s] Invoking command in '/home/idoavny/my_bot_dev/build/my_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/idoavny/my_bot_dev -DCMAKE_INSTALL_PREFIX=/home/idoavny/my_bot_dev/install/my_bot
+[1.217s] -- The C compiler identification is GNU 13.3.0
+[2.052s] -- The CXX compiler identification is GNU 13.3.0
+[2.104s] -- Detecting C compiler ABI info
+[2.295s] -- Detecting C compiler ABI info - done
+[2.304s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.374s] -- Detecting C compile features
+[2.376s] -- Detecting C compile features - done
+[2.403s] -- Detecting CXX compiler ABI info
+[2.498s] -- Detecting CXX compiler ABI info - done
+[2.508s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.509s] -- Detecting CXX compile features
+[2.509s] -- Detecting CXX compile features - done
+[2.712s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.941s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[3.217s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[3.416s] -- Added test 'copyright' to check source files copyright and LICENSE
+[3.433s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.434s] -- Configured cppcheck include dirs: 
+[3.434s] -- Configured cppcheck exclude dirs and/or files: 
+[3.446s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[3.446s] -- Configured cpplint exclude dirs and/or files: 
+[3.448s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.448s] -- Configured 'flake8' exclude dirs and/or files: 
+[3.451s] -- Added test 'lint_cmake' to check CMake code style
+[3.453s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[3.462s] -- Added test 'uncrustify' to check C / C++ code style
+[3.462s] -- Configured uncrustify additional arguments: 
+[3.464s] -- Added test 'xmllint' to check XML markup files
+[3.467s] -- Configuring done (3.4s)
+[3.471s] -- Generating done (0.0s)
+[3.473s] -- Build files have been written to: /home/idoavny/my_bot_dev/build/my_bot
+[3.479s] Invoked command in '/home/idoavny/my_bot_dev/build/my_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/idoavny/my_bot_dev -DCMAKE_INSTALL_PREFIX=/home/idoavny/my_bot_dev/install/my_bot
+[3.479s] Invoking command in '/home/idoavny/my_bot_dev/build/my_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/idoavny/my_bot_dev/build/my_bot -- -j12 -l12
+[3.515s] Invoked command in '/home/idoavny/my_bot_dev/build/my_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/idoavny/my_bot_dev/build/my_bot -- -j12 -l12
+[3.525s] Invoking command in '/home/idoavny/my_bot_dev/build/my_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/idoavny/my_bot_dev/build/my_bot
+[3.533s] -- Install configuration: ""
+[3.533s] -- Installing: /home/idoavny/my_bot_dev/install/my_bot/share/my_bot/config
+[3.533s] -- Installing: /home/idoavny/my_bot_dev/install/my_bot/share/my_bot/config/empty.yaml
+[3.533s] -- Installing: /home/idoavny/my_bot_dev/install/my_bot/share/my_bot/description
+[3.533s] -- Installing: /home/idoavny/my_bot_dev/install/my_bot/share/my_bot/description/robot.urdf.xacro
+[3.533s] -- Installing: /home/idoavny/my_bot_dev/install/my_bot/share/my_bot/launch
+[3.533s] -- Installing: /home/idoavny/my_bot_dev/install/my_bot/share/my_bot/launch/rsp.launch.py
+[3.533s] -- Installing: /home/idoavny/my_bot_dev/install/my_bot/share/my_bot/worlds
+[3.533s] -- Installing: /home/idoavny/my_bot_dev/install/my_bot/share/my_bot/worlds/empty.world
+[3.533s] -- Installing: /home/idoavny/my_bot_dev/install/my_bot/share/ament_index/resource_index/package_run_dependencies/my_bot
+[3.534s] -- Installing: /home/idoavny/my_bot_dev/install/my_bot/share/ament_index/resource_index/parent_prefix_path/my_bot
+[3.534s] -- Installing: /home/idoavny/my_bot_dev/install/my_bot/share/my_bot/environment/ament_prefix_path.sh
+[3.534s] -- Installing: /home/idoavny/my_bot_dev/install/my_bot/share/my_bot/environment/ament_prefix_path.dsv
+[3.534s] -- Installing: /home/idoavny/my_bot_dev/install/my_bot/share/my_bot/environment/path.sh
+[3.534s] -- Installing: /home/idoavny/my_bot_dev/install/my_bot/share/my_bot/environment/path.dsv
+[3.534s] -- Installing: /home/idoavny/my_bot_dev/install/my_bot/share/my_bot/local_setup.bash
+[3.535s] -- Installing: /home/idoavny/my_bot_dev/install/my_bot/share/my_bot/local_setup.sh
+[3.535s] -- Installing: /home/idoavny/my_bot_dev/install/my_bot/share/my_bot/local_setup.zsh
+[3.535s] -- Installing: /home/idoavny/my_bot_dev/install/my_bot/share/my_bot/local_setup.dsv
+[3.535s] -- Installing: /home/idoavny/my_bot_dev/install/my_bot/share/my_bot/package.dsv
+[3.535s] -- Installing: /home/idoavny/my_bot_dev/install/my_bot/share/ament_index/resource_index/packages/my_bot
+[3.535s] -- Installing: /home/idoavny/my_bot_dev/install/my_bot/share/my_bot/cmake/my_botConfig.cmake
+[3.535s] -- Installing: /home/idoavny/my_bot_dev/install/my_bot/share/my_bot/cmake/my_botConfig-version.cmake
+[3.535s] -- Installing: /home/idoavny/my_bot_dev/install/my_bot/share/my_bot/package.xml
+[3.537s] Invoked command in '/home/idoavny/my_bot_dev/build/my_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/idoavny/my_bot_dev/build/my_bot
